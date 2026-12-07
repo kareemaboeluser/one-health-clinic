@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>One-Health — مراكز طبية متعددة التخصصات</title>
+<meta name="description" content="One-Health: أكثر من 28 تخصصًا طبيًا في ستة مراكز بالقاهرة والإسكندرية. حجز بموعد محدد، واستشارات هاتفية وفيديو، ورقم واحد: 15292.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root{
+  --red:#DA291C; --green:#007F3B; --navy:#003087; --blue:#005EB8;
+  --white:#FFFFFF; --ink:#0B0C0C; --mute:#4C6272; --line:#B1B4B6; --pale:#F0F4F5;
+  --ar:'IBM Plex Sans Arabic',system-ui,sans-serif; --lat:'Source Sans 3',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;padding-top:26px;background:var(--white);color:var(--ink);font-family:var(--ar);font-size:18px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+h1,h2,h3,p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:3px solid #FFDD00;outline-offset:0;box-shadow:0 0 0 6px var(--ink)}
+.col{width:min(960px,100% - 32px);margin-inline:auto}
+.prose{max-width:660px}
+@media(max-width:640px){.col{width:calc(100% - 24px)}}
+
+.dbar{position:fixed;inset-block-start:0;inset-inline:0;height:26px;z-index:80;display:flex;align-items:center;justify-content:center;background:#0B0C0C;color:#DDE5E8;font-size:11.5px}
+
+.hd{border-bottom:1px solid var(--line);background:var(--white)}
+.hd__in{display:flex;align-items:center;gap:20px;padding-block:14px;flex-wrap:wrap}
+.hd__n{font-weight:700;font-size:20px;color:var(--navy);text-decoration:none}
+.hd__n span{font-family:var(--lat);font-weight:700}
+.hd__tel{margin-inline-start:auto;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;border-radius:0}
+.hd__tel:hover{background:#00662F}
+
+.alert{background:var(--red);color:#fff;padding-block:14px;font-weight:700}
+.alert p{display:flex;gap:10px;align-items:flex-start}
+.alert svg{flex:none;margin-top:3px}
+
+section{padding-block:64px}
+@media(max-width:640px){section{padding-block:48px}}
+h1{font-size:clamp(30px,4.4vw,40px);line-height:1.2;font-weight:700;color:var(--ink)}
+h2{font-size:clamp(26px,3.2vw,32px);line-height:1.25;font-weight:700;color:var(--navy)}
+h3{font-size:20px;font-weight:700}
+.lead{margin-top:16px;font-size:19px;color:var(--mute);max-width:660px}
+
+/* task card */
+.task{margin-top:32px;border:2px solid var(--navy);padding:0}
+.task__h{background:var(--navy);color:#fff;padding:16px 20px;font-weight:700;font-size:20px}
+.task__b{padding:24px 20px}
+.task__b p{max-width:660px}
+.task__b .big{font-size:24px;font-weight:700;color:var(--navy);margin-top:6px}
+.task__b .big a{color:var(--navy)}
+.task__btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;font:inherit;font-weight:700;border:2px solid var(--blue);background:var(--white);color:var(--blue);cursor:pointer;text-decoration:none;transition:background 120ms linear,color 120ms linear}
+.btn:hover{background:var(--pale)}
+.btn[aria-pressed="true"],.btn--p{background:var(--blue);color:#fff}
+.btn--p:hover{background:#004B93}
+.btn--g{border-color:var(--green);color:var(--green)}
+.btn--g:hover{background:#F0F7F2}
+.btn[aria-pressed="true"].btn--g{background:var(--green);color:#fff}
+.task__out{margin-top:20px;padding-top:18px;border-top:1px solid var(--line);min-height:76px}
+.task__out .k{font-weight:700;color:var(--navy);display:block}
+.task__out .v{font-size:19px;margin-top:4px;display:block}
+
+/* cards */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+@media(max-width:700px){.cards{grid-template-columns:1fr}}
+.card{border:1px solid var(--line);padding:22px 20px;display:flex;flex-direction:column;gap:10px}
+.card h3{color:var(--navy)}
+.card p{color:var(--mute);font-size:17px}
+.card .btn{margin-top:auto;align-self:flex-start}
+
+/* branches */
+.br{border-top:1px solid var(--line);margin-top:28px}
+.br__row{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding-block:18px;border-bottom:1px solid var(--line)}
+.br__row h3{color:var(--ink)}
+.br__row .ad{color:var(--mute);font-size:17px;grid-column:1}
+.br__row .hr{font-weight:700;color:var(--green);grid-column:2;grid-row:1 / span 2;align-self:center;text-align:start;white-space:nowrap;font-variant-numeric:tabular-nums}
+.br__row .hr.closed{color:var(--red)}
+@media(max-width:640px){.br__row{grid-template-columns:1fr}.br__row .hr{grid-column:1;grid-row:auto;align-self:start;margin-top:6px;white-space:normal}}
+
+.note{margin-top:24px;padding:18px 20px;background:var(--pale);border-inline-start:6px solid var(--blue);color:var(--ink)}
+.note p{max-width:660px}
+
+.ft{border-top:1px solid var(--line);padding-block:36px 44px;color:var(--mute);font-size:15px}
+.ft__in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:flex-end}
+.ft b{color:var(--ink)}
+.ft .line{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;line-height:1.7}
+.skip{position:absolute;inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:12px;top:34px;z-index:90;background:#FFDD00;color:#0B0C0C;padding:10px 14px;font-weight:700}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div class="dbar" role="note">نسخة تجريبية غير رسمية</div>
+
+<header class="hd">
+  <div class="col hd__in">
+    <a class="hd__n" href="#main"><span>One-Health</span> — ون هيلث</a>
+    <a class="hd__tel" href="tel:15292">اتصل: <span dir="ltr">15292</span></a>
+  </div>
+</header>
+
+<div class="alert" role="alert">
+  <div class="col">
+    <p><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V8h2v5z"/></svg>
+    <span>مواعيد الفروع كما تنشرها المراكز: مراكز مدينة نصر والمهندسين والإسكندرية مغلقة يوم الجمعة، وفرعا المعادي ومصر الجديدة ومول O1 يعملان الجمعة من 2 صباحًا حتى 10 مساءً.</span></p>
+  </div>
+</div>
+
+<main id="main">
+  <section>
+    <div class="col">
+      <h1>رعاية طبية في أكثر من 28 تخصصًا، بموعد محدد لا بانتظار</h1>
+      <p class="lead">ستة مراكز في القاهرة والإسكندرية، للمؤمَّن عليهم وغير المؤمَّن عليهم. تحجز موعدك فتحضر في الوقت الذي اخترته، أو تتحدث إلى طبيب على الهاتف أو بالفيديو.</p>
+
+      <div class="task">
+        <div class="task__h">ابدأ من هنا</div>
+        <div class="task__b">
+          <div id="taskBody">
+            <p>اختر ما تريد أن تفعله، وسيظهر لك ما تحتاجه بالضبط: الرقم، أو الخطوات، أو أقرب مركز يعمل اليوم.</p>
+          </div>
+          <div class="task__btns" role="group" aria-label="اختر ما تريد فعله">
+            <button class="btn btn--p" data-task="book" aria-pressed="true" aria-controls="taskBody">احجز موعدًا</button>
+            <button class="btn" data-task="change" aria-pressed="false" aria-controls="taskBody">غيّر موعدك</button>
+            <button class="btn btn--g" data-task="call" aria-pressed="false" aria-controls="taskBody">اتصل بنا</button>
+          </div>
+          <div class="task__out" aria-live="polite" id="taskOut"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--pale)">
+    <div class="col">
+      <h2>ما يمكنك عمله من هنا</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>احجز موعدًا في مركز</h3>
+          <p>اختر الفرع والوقت المناسب لك، فتحضر في موعدك دون انتظار بالأولوية.</p>
+          <a class="btn btn--p" href="tel:15292">اتصل على <span dir="ltr">15292</span></a>
+        </div>
+        <div class="card">
+          <h3>تحدث إلى طبيب الآن</h3>
+          <p>أطباء الأسرة متاحون على الهاتف 24 ساعة طوال الأسبوع للحالات الشائعة.</p>
+          <a class="btn" href="tel:15292">ابدأ المكالمة</a>
+        </div>
+        <div class="card">
+          <h3>استشارة بالفيديو</h3>
+          <p>رعاية أولية ومتخصصة عبر الهاتف أو الفيديو، للمؤمَّن عليهم وغير المؤمَّن عليهم.</p>
+          <a class="btn" href="tel:15292">اسأل عن الاستشارة</a>
+        </div>
+        <div class="card">
+          <h3>سجلك الطبي في مكان واحد</h3>
+          <p>يُحفظ تاريخك الطبي إلكترونيًا في مكان واحد، ليكون أمام طبيبك عند كل زيارة.</p>
+          <a class="btn" href="tel:15292">اسأل عن سجلك</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="col">
+      <h2>المراكز والمواعيد</h2>
+      <p class="lead">المواعيد كما تنشرها المراكز. اتصل قبل الحضور لتأكيد موعدك.</p>
+      <div class="br">
+        <div class="br__row">
+          <h3>مركز مدينة نصر — مستشفى دار الفؤاد</h3>
+          <span class="ad">شارع يوسف عباس، مدينة نصر، القاهرة</span>
+          <span class="hr">12:00 ظهرًا — 10:00 مساءً · الجمعة مغلق</span>
+        </div>
+        <div class="br__row">
+          <h3>مركز المهندسين</h3>
+          <span class="ad">48 شارع عبد المنعم رياض، العجوزة، القاهرة</span>
+          <span class="hr">12:00 ظهرًا — 10:00 مساءً · الجمعة مغلق</span>
+        </div>
+        <div class="br__row">
+          <h3>مركز الإسكندرية</h3>
+          <span class="ad">قطعة 345 طريق الجيش، سابا باشا، الرمل الأول، الإسكندرية</span>
+          <span class="hr">12:00 ظهرًا — 10:00 مساءً · الجمعة مغلق</span>
+        </div>
+        <div class="br__row">
+          <h3>مركز المعادي — دجلة</h3>
+          <span class="ad">23 ب، شارع 255، دجلة المعادي، القاهرة</span>
+          <span class="hr">9:00 صباحًا — 11:30 مساءً · الجمعة 2:00 ص — 10:00 م</span>
+        </div>
+        <div class="br__row">
+          <h3>مركز مصر الجديدة — الكوربة</h3>
+          <span class="ad">6 شارع بغداد، الكوربة، مصر الجديدة، القاهرة</span>
+          <span class="hr">9:00 صباحًا — 11:30 مساءً · الجمعة 2:00 ص — 10:00 م</span>
+        </div>
+        <div class="br__row">
+          <h3>مركز مول O1</h3>
+          <span class="ad">مول O1، محور محمد نجيب</span>
+          <span class="hr">9:00 صباحًا — 11:30 مساءً · الجمعة 2:00 ص — 10:00 م</span>
+        </div>
+      </div>
+
+      <div class="note">
+        <p>للمؤمَّن عليهم وغير المؤمَّن عليهم: يمكنك الحجز أو السؤال عن التغطية على الرقم <a href="tel:15292"><span dir="ltr">15292</span></a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="col">
+    <div class="ft__in">
+      <div><b>One-Health — ون هيلث</b><div>أكثر من 28 تخصصًا · ستة مراكز · استشارات هاتفية وفيديو</div></div>
+      <div><a class="btn btn--g" href="tel:15292">اتصل على <span dir="ltr">15292</span></a></div>
+    </div>
+    <p class="line">نسخة تجريبية غير رسمية أُعدّت لعرض التصميم فقط، وليست الموقع الرسمي للمراكز. المعلومات والمواعيد منقولة من الموقع الرسمي، ويجب التأكد منها عند الحجز.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var out=document.getElementById('taskOut');
+  var data={
+    book:{k:'الحجز برقم واحد',v:'اتصل على <a href="tel:15292"><span dir="ltr">15292</span></a> واختر المركز والوقت. الحجز بموعد محدد، فلا انتظار بالأولوية.'},
+    change:{k:'تغيير الموعد',v:'اتصل على <a href="tel:15292"><span dir="ltr">15292</span></a> برقم موعدك أو رقم هاتفك، وسيُعاد ترتيب الموعد على أول وقت متاح لك.'},
+    call:{k:'التحدث إلى طبيب',v:'أطباء الأسرة على الرقم <a href="tel:15292"><span dir="ltr">15292</span></a> على مدار 24 ساعة طوال الأسبوع.'}
+  };
+  var btns=[].slice.call(document.querySelectorAll('[data-task]'));
+  function pick(b){
+    btns.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});
+    var d=data[b.dataset.task];
+    out.innerHTML='<span class="k">'+d.k+'</span><span class="v">'+d.v+'</span>';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){pick(b);b.focus();});});
+  pick(btns[0]);
+})();
+</script>
+</body>
+</html>
